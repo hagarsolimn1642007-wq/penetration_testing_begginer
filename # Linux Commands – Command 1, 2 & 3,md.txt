@@ -1,0 +1,518 @@
+# Linux Commands – Command 1, 2 & 3
+
+## Command 1
+
+**1. ls**
+
+`ls` اختصار لكلمة List.
+
+وظيفته إنه يعرض الـ files والـ directories الموجودة في المكان اللي أنت واقف فيه.
+
+Examples:
+
+`ls`
+
+يعرض الـ files والـ directories الموجودة في المكان الحالي.
+
+`ls -a`
+
+يعرض كل حاجة، الـ hidden والـ non-hidden files والـ directories.
+
+`ls -l`
+
+يعرض الملفات بطريقة Long List، يعني يعرض information أكتر زي:
+- Permissions
+- Owner
+- Date
+
+`ls -al`
+
+يجمع بين الـ options الاتنين، فيعرض الـ hidden والـ non-hidden files بطريقة Long List.
+
+ممكن كمان تكتب المسار بعد الأمر عشان يعرض المحتويات الموجودة في المسار ده.
+
+---
+
+**2. pwd**
+
+`pwd` اختصار لـ Print Working Directory.
+
+وظيفته إنه يعرض المسار أو المكان اللي أنت واقف فيه حاليًا.
+
+---
+
+**3. cd**
+
+`cd` اختصار لـ Change Directory.
+
+وظيفته إنك تغير المكان اللي أنت واقف فيه وتروح لمكان تاني.
+
+Example:
+
+`cd home`
+
+ينقلك إلى الـ home directory.
+
+---
+
+**4. man**
+
+`man` بتعرض لك كل المعلومات الخاصة بأي command.
+
+Example:
+
+`man ls`
+
+يعرض المعلومات الخاصة بأمر ls.
+
+وللخروج اضغط `Q`.
+
+ممكن كمان تستخدم طريقة تانية، وهي إنك تكتب اسم الـ command وبعده:
+
+`--help`
+
+Example:
+
+`cd --help`
+
+ودي طريقتين تقدر تعرف بيهم معلومات أكتر عن أي command.
+
+---
+
+**5. cp**
+
+`cp` اختصار لـ Copy.
+
+وظيفته إنه يعمل Copy للـ files.
+
+ممكن تنسخ file من مكان لمكان تاني، أو تعمل منه copy باسم جديد.
+
+Example:
+
+`cp a.txt desktop`
+
+ينسخ الملف a.txt إلى desktop.
+
+وممكن تعمل copy للملف باسم تاني:
+
+`cp a.txt b.txt`
+
+---
+
+**6. touch**
+
+`touch` وظيفته إنه يعمل Create لملف جديد.
+
+Example:
+
+`touch a.txt`
+
+هيعمل file جديد اسمه a.txt.
+
+---
+
+**7. mv**
+
+`mv` وظيفته إنه ينقل file من مكان لمكان تاني، زي Cut في Windows.
+
+وممكن كمان تستخدمه عشان تعمل Rename للملف.
+
+Example:
+
+`mv b.txt /home/student`
+
+ينقل الملف إلى المكان المحدد.
+
+وممكن تستخدمه لتغيير اسم الملف:
+
+`mv b.txt c.txt`
+
+---
+
+**8. mkdir**
+
+`mkdir` اختصار لـ Make Directory.
+
+وظيفته إنه يعمل Create لـ directory جديدة.
+
+Example:
+
+`mkdir test`
+
+هيعمل directory اسمها test.
+
+---
+
+**9. rmdir**
+
+`rmdir` وظيفته إنه يمسح directory.
+
+لكن لازم تكون الـ directory فاضية.
+
+لو الـ directory فيها files، مش هيقدر يمسحها.
+
+---
+
+**10. rm**
+
+`rm` وظيفته إنه يمسح file.
+
+ولو عايز تمسح directory فيها محتويات، تستخدم:
+
+`rm -r`
+
+وبعدها تكتب اسم الـ directory.
+
+---
+
+**11. cat**
+
+`cat` وظيفته إنه يعرض محتويات الـ file.
+
+Example:
+
+`cat a.txt`
+
+هيعرض الكلام الموجود داخل الملف.
+
+---
+
+**12. nano**
+
+`nano` عبارة عن Text Editor في الـ terminal، زي Notepad في Windows.
+
+ممكن تستخدمه عشان تعمل أو تعدل file وتكتب جواه أي كلام.
+
+لحفظ الملف:
+- Ctrl + X
+- Y
+- Enter
+
+وممكن تستخدم Tab عشان يكمل لك اسم الملف أو الكلمة لو مفيش حاجة مشابهة ليها في نفس المكان.
+
+---
+
+## Command 2
+
+**1. grep**
+
+`grep` وظيفته إنه يعمل Search for Text in File.
+
+بتكتب الأمر وبعده الكلمة اللي عايز تدور عليها، وبعدها اسم الملف.
+
+Example:
+
+`grep hi file.txt`
+
+هيدور داخل الملف على أي سطر فيه كلمة hi، ويعرض لك السطور دي.
+
+ممكن تكتب الكلمة بين Double Quotes برضه.
+
+---
+
+**2. head**
+
+`head` بتعرض بداية الـ file.
+
+By default بتعرض أول 10 سطور من الملف.
+
+Example:
+
+`head file.txt`
+
+يعرض أول 10 سطور.
+
+وممكن تحدد عدد السطور باستخدام:
+
+`head -n 2 file.txt`
+
+يعرض أول سطرين.
+
+---
+
+**3. tail**
+
+`tail` عكس head بالضبط.
+
+بتعرض آخر 10 سطور من الملف By default.
+
+Example:
+
+`tail file.txt`
+
+يعرض آخر 10 سطور.
+
+وممكن تحدد عدد السطور:
+
+`tail -n 3 file.txt`
+
+يعرض آخر 3 سطور.
+
+`tail -f`
+
+بتعرض محتوى الملف وبتفضل مستنية أي كلام جديد يتضاف للملف، وأول ما يتضاف بتعرضه.
+
+بتفيد في Log Files عشان تراقب أي حاجة جديدة بتضاف.
+
+للخروج اضغط Ctrl + C.
+
+---
+
+**4. less**
+
+`less` بتعرض محتوى الـ file على One Screen.
+
+يعني بدل ما تعرض كل المحتوى مرة واحدة، بتعرض جزء منه على قد الصفحة اللي قدامك.
+
+ولو عايز تشوف باقي المحتوى، دوس Enter.
+
+---
+
+**5. ps aux**
+
+`ps aux` بتعرض كل الـ Processes الموجودة في السيستم.
+
+يعني بتعرض الـ processes اللي شغالة على الجهاز.
+
+لو فتحت برنامج زي Firefox، هتلاقيه ظهر في النتيجة.
+
+ولو قفلت البرنامج وشغلت الأمر تاني، مش هتلاقيه موجود.
+
+---
+
+**6. lsof**
+
+`lsof` اختصار لـ List Open Files.
+
+بتعرض الـ Open Files الموجودة على السيستم.
+
+`lsof -i`
+
+بتعرض الـ Open Files اللي ليها Internet Address أو Network Connection.
+
+---
+
+**7. netstat -ant**
+
+`netstat` بتعرض معلومات عن الـ Network Connections.
+
+والأمر اللي بنستخدمه:
+
+`netstat -ant`
+
+بيعرض الـ Connections المفتوحة حاليًا.
+
+ومن الأمثلة اللي ظهرت في المحاضرة:
+- Port 22: SSH
+- Port 80: Apache Server
+
+---
+
+**8. ifconfig**
+
+`ifconfig` بتعرض Network Information.
+
+زي:
+- IP Address
+- Netmask
+- Broadcast
+- MAC Address
+
+---
+
+**9. sort**
+
+`sort` وظيفته إنه يرتب الـ file.
+
+Example:
+
+`sort file.txt`
+
+هيعرض السطور الموجودة في الملف بعد ترتيبها.
+
+ولو عايز تحتفظ بالنتيجة في file جديد، تستخدم:
+
+`sort file.txt > sortedfile.txt`
+
+كده هيحفظ النتيجة في ملف جديد.
+
+---
+
+## Command 3
+
+**1. uniq**
+
+`uniq` وظيفته إنه يشيل الـ Duplicate Lines.
+
+لكن لازم تعرف إن `uniq` بيشيل السطور المكررة اللي ورا بعض.
+
+عشان يشتغل بشكل صحيح مع كل السطور المكررة، لازم الأول تعمل Sort للملف.
+
+Example:
+
+`sort file.txt | uniq`
+
+الأمر ده بيرتب الملف الأول، وبعد كده يشيل السطور المكررة.
+
+العلامة `|` بتاخد الـ Output من الأمر الأول وتديه كـ Input للأمر التاني.
+
+ولو عايز تحفظ النتيجة في ملف جديد:
+
+`sort file.txt | uniq > unique_file.txt`
+
+---
+
+**2. stat**
+
+`stat` بتعرض Information عن الـ File.
+
+زي:
+- File Name
+- Size
+- Blocks
+- Owner
+- Group
+- Date Created
+- Date Modified
+
+Example:
+
+`stat file.txt`
+
+---
+
+**3. ping**
+
+`ping` بتستخدم عشان تختبر الاتصال بين جهازك وأي حاجة خارجية، زي Google.
+
+يعني بتعرف هل فيه Connection بينك وبين الجهاز أو السيرفر التاني ولا لأ.
+
+---
+
+**4. whoami**
+
+`whoami` بتعرض اسم الـ User اللي شغال حاليًا على الجهاز.
+
+Example:
+
+`whoami`
+
+---
+
+**5. passwd**
+
+`passwd` بتستخدم عشان تغير الـ Password بتاع الـ User.
+
+لما تكتب الأمر، هيطلب منك:
+1. الـ Current Password.
+2. الـ New Password.
+3. تكتب الـ New Password مرة تانية.
+
+---
+
+**6. kill**
+
+`kill` بتستخدم عشان تعمل Terminate لأي Process شغالة.
+
+الأول بتستخدم:
+
+`ps aux`
+
+عشان تعرف الـ Processes الموجودة، وتجيب الـ PID بتاع الـ Process اللي عايز توقفها.
+
+بعد كده تستخدم:
+
+`kill PID`
+
+وبكده الـ Process بتتوقف.
+
+---
+
+**7. find**
+
+`find` بتستخدم عشان تعمل Search عن File.
+
+بتكتب الأمر وبعده المسار اللي عايز تدور فيه، وبعد كده اسم الحاجة اللي عايز تدور عليها.
+
+Example:
+
+`find / -name "*.txt"`
+
+ده بيدور في النظام كله على أي file اسمه بينتهي بـ .txt.
+
+ممكن تظهر رسالة Permission Denied.
+
+في الحالة دي ممكن تستخدم:
+
+`sudo find / -name "*.txt"`
+
+`sudo` زي Run as Administrator.
+
+---
+
+**8. ln**
+
+`ln` بتستخدم عشان تعمل Link File.
+
+فيه نوعين من الـ Links:
+- Hard Link
+- Symbolic Link (Soft Link)
+
+**Hard Link**
+
+عشان تعمل Hard Link بتكتب:
+
+`ln original.txt hardlink.txt`
+
+الأول بتكتب اسم الـ file الأصلي، وبعد كده اسم الـ link اللي عايز تعمله.
+
+الـ Hard Link بيشير على الـ Data نفسها.
+
+يعني لو مسحت اسم الملف الأصلي، الـ Hard Link هيفضل شغال.
+
+**Symbolic Link (Soft Link)**
+
+عشان تعمل Soft Link بتستخدم:
+
+`ln -s original.txt softlink.txt`
+
+الأول بتكتب اسم الـ file الأصلي، وبعد كده اسم الـ link.
+
+الـ Soft Link بيشير على الـ Original File نفسه، زي Shortcut.
+
+يعني لو مسحت الـ Original File، الـ Soft Link مش هيبقى شغال، لأنه بيشير على file مش موجود.
+
+---
+
+## Hard Link vs Soft Link
+
+**Soft Link:**
+- بيشير على الـ Original File.
+- شبه الـ Shortcut.
+- لو مسحت الـ Original File، الـ Soft Link مش هيشتغل.
+
+**Hard Link:**
+- بيشير على الـ Data مباشرة.
+- لو مسحت الـ Original File، الـ Hard Link هيفضل شغال.
+
+## Important Symbols
+
+`-a` : تعرض الـ Hidden والـ Non-hidden files.
+
+`-l` : تعرض الملفات بطريقة Long List بمعلومات أكتر.
+
+`-r` : تستخدم مع rm عشان تمسح Directory فيها محتويات.
+
+`-n` : تحدد عدد السطور.
+
+`-f` : تستخدم مع tail عشان تراقب أي محتوى جديد بيتضاف للملف.
+
+`-i` : تستخدم مع lsof عشان تعرض الـ Open Files اللي ليها Network Connection.
+
+`-s` : تستخدم مع ln عشان تعمل Symbolic Link.
+
+`|` : بتاخد الـ Output من أمر وتديه كـ Input لأمر تاني.
+
+`>` : بتخزن الـ Output في File.
+
+`*` : بتستخدم عشان تدور على أي اسم ينتهي بجزء معين من الاسم.
